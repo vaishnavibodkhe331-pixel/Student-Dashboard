@@ -18,7 +18,7 @@ EduManage is a student dashboard designed to make student record management easi
 - **Local Storage:** Saves student records in the browser, even after refreshing the page.
 - **Responsive Design:** Works across different screen sizes.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **HTML5** – Structure of the web application.
 - **CSS3** – Styling and layout.
@@ -27,7 +27,7 @@ EduManage is a student dashboard designed to make student record management easi
 - **Local Storage** – Storing student records in the browser.
 
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 Student-Management-System/
@@ -35,7 +35,7 @@ Student-Management-System/
 └── studentdashboard.html
 ```
 
-## 🎯 Learning Outcomes
+## Learning Outcomes
 
 Through this project, I practised:
 - HTML form creation and validation.
